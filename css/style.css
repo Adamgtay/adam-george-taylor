@@ -13,7 +13,7 @@ html {
 }
 
 body {
-    font-family: "adobe-caslon-pro", Georgia, serif;
+    font-family: "IBM Plex Mono", monospace;
     font-size: 17px;
     line-height: 1.7;
     font-weight: 400;
@@ -80,7 +80,7 @@ h3 {
 }
 
 .caption h3 {
-    font-family: "adobe-caslon-pro", Georgia, serif;
+    font-family: "IBM Plex Mono", monospace;
     font-size: 1rem;
     font-weight: 500;
     color: #222;
@@ -88,7 +88,7 @@ h3 {
 }
 
 .caption p {
-    font-family: "adobe-caslon-pro", Georgia, serif;
+    font-family: "IBM Plex Mono", monospace;
     font-size: .9rem;
     color: #666;
     line-height: 1.5;
